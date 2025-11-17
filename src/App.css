@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: f !important;
+}
+
+.App {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iconButton {
+    transition: all 0.5s !important;
+}
+
+.iconButton:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.iconButton.check:hover {
+    box-shadow: 0 4px 7px #1b5e20;
+}
+
+.iconButton.edit:hover {
+    box-shadow: 0 4px 7px #01579b;
+}
+
+.iconButton.delete:hover {
+    box-shadow: 0 4px 7px #b71c1c;
+}
+
+/* CUSTOM FONTS */
+@font-face {
+    font-family: f;
+    src: "../public/fonts/Amiri-BoldItalic.ttf";
+}
+
+/* //=== CUSTOM FONTS ===// */
+
+/* تخصيص شكل الـ scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
